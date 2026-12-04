@@ -1,4 +1,34 @@
 - commits:
+    - subject: Drop presets already extended by balena-io/renovate-config
+      hash: 5f69f9b27b81fc465e87b501c5ca957bb67d8749
+      body: >
+        config:recommended, config:best-practices, :semanticCommitsDisabled and
+
+        helpers:pinGitHubActionDigests are all in the extends list of
+
+        github>balena-io/renovate-config. Renovate only dedupes presets along
+        the
+
+        ancestor chain, so listing them here merged config:recommended four
+        times
+
+        per resolve instead of twice.
+
+
+        The resolved config is unchanged apart from the duplicate array entries
+
+        (packageRules 2962 -> 1502, customManagers 12 -> 8).
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Kyle Harding <kyle@balena.io>
+        signed-off-by: Kyle Harding <kyle@balena.io>
+      author: Kyle Harding
+      nested: []
+  version: 0.7.9
+  title: ""
+  date: 2026-12-04T18:40:14.545Z
+- commits:
     - subject: Update flowzonify to v0.4.0
       hash: a81a94646b69f7a72fc1d52a2bfa4b05673c535a
       body: |
