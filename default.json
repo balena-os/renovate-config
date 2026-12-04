@@ -1,10 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended",
-    "config:best-practices",
-    ":semanticCommitsDisabled",
-    "helpers:pinGitHubActionDigests",
     "github>balena-io/renovate-config"
   ],
   "commitMessagePrefix": "Update",
