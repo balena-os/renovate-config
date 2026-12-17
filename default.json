@@ -85,6 +85,12 @@
       "enabled": false
     },
     {
+      "description": "Skip Dockerfiles in forks of upstream projects, where they are upstream fixtures and contrib images",
+      "matchRepositories": ["balena-os/balena-engine", "balena-os/poky"],
+      "matchManagers": ["dockerfile"],
+      "enabled": false
+    },
+    {
       "description": "Lower priority and weekend schedule github-actions updates",
       "matchManagers": ["github-actions"],
       "prPriority": -1,
