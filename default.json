@@ -12,7 +12,9 @@
   "enabledManagers": [
     "git-submodules",
     "github-actions",
-    "custom.regex"
+    "custom.regex",
+    "dockerfile",
+    "pre-commit"
   ],
   "git-submodules": {
     "enabled": true
