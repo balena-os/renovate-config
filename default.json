@@ -12,7 +12,9 @@
   "enabledManagers": [
     "git-submodules",
     "github-actions",
-    "custom.regex"
+    "custom.regex",
+    "dockerfile",
+    "pre-commit"
   ],
   "git-submodules": {
     "enabled": true
@@ -80,6 +82,12 @@
       "description": "Disable GitHub Actions updates for balena-yocto-scripts as we use a post-upgrade task to update it to the latest commit",
       "matchManagers": ["github-actions"],
       "matchDepNames": ["balena-os/balena-yocto-scripts"],
+      "enabled": false
+    },
+    {
+      "description": "Skip Dockerfiles in forks of upstream projects, where they are upstream fixtures and contrib images",
+      "matchRepositories": ["balena-os/balena-engine", "balena-os/poky"],
+      "matchManagers": ["dockerfile"],
       "enabled": false
     },
     {
