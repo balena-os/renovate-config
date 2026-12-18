@@ -1,4 +1,27 @@
 - commits:
+    - subject: Enable dockerfile and pre-commit managers
+      hash: 436ed8a4f94f5e3df1193b4f1a022c9397e00024
+      body: |
+        enabledManagers is not mergeable, so our list replaces the one in
+        balena-io/renovate-config. Since 7c74274 that has dropped both
+        managers for every balena-os repo. Dockerfiles never get the digest
+        pinning from config:best-practices, and our pre-commit block does
+        nothing.
+
+        Keep "pre-commit": {"enabled": true}. The pre-commit manager is
+        disabled by default, and Renovate still checks that flag for managers
+        listed in enabledManagers.
+      footer:
+        Change-type: minor
+        change-type: minor
+        Signed-off-by: Kyle Harding <kyle@balena.io>
+        signed-off-by: Kyle Harding <kyle@balena.io>
+      author: Kyle Harding
+      nested: []
+  version: 0.8.0
+  title: ""
+  date: 2026-12-18T09:02:46.183Z
+- commits:
     - subject: Drop presets already extended by balena-io/renovate-config
       hash: 5f69f9b27b81fc465e87b501c5ca957bb67d8749
       body: >
